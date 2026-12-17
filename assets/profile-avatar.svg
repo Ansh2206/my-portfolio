@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
+  <title id="title">AV portfolio avatar</title>
+  <desc id="desc">Teal initials AV centered on a dark navy circular background.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18283f"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="200" r="196" fill="url(#g)"/>
+  <circle cx="200" cy="200" r="168" fill="none" stroke="#43d9b2" stroke-width="5" opacity=".65"/>
+  <text x="200" y="225" text-anchor="middle" fill="#43d9b2" font-family="Arial, Helvetica, sans-serif" font-size="116" font-weight="800" letter-spacing="-8">AV</text>
+</svg>
